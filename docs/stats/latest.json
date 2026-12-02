@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01 21:36 UTC",
+  "updated_at": "2026-12-02 17:38 UTC",
   "repository": "Crosis47/tmodloader",
   "docker_image": "crosis47/tmodloader",
   "ghcr_image": "ghcr.io/crosis47/tmodloader",
   "metrics": {
-    "docker_pulls": 4774,
+    "docker_pulls": 4863,
     "docker_stars": 0,
     "github_stars": 6,
     "github_forks": 1,
@@ -12,10 +12,10 @@
     "issues_closed": 0,
     "prs_open": 0,
     "prs_merged": 52,
-    "ghcr_pulls": 14133,
-    "ghcr_day": 24,
-    "ghcr_week": 137,
-    "ghcr_week_start": "2026-11-25",
-    "ghcr_week_end": "2026-12-01"
+    "ghcr_pulls": 14145,
+    "ghcr_day": 12,
+    "ghcr_week": 129,
+    "ghcr_week_start": "2026-11-26",
+    "ghcr_week_end": "2026-12-02"
   }
 }
