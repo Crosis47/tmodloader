@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:29 UTC",
+  "updated_at": "2027-01-01 20:07 UTC",
   "repository": "Crosis47/tmodloader",
   "docker_image": "crosis47/tmodloader",
   "ghcr_image": "ghcr.io/crosis47/tmodloader",
@@ -12,9 +12,9 @@
     "issues_closed": 0,
     "prs_open": 0,
     "prs_merged": 52,
-    "ghcr_pulls": 16200,
-    "ghcr_day": 28,
-    "ghcr_week": 557,
+    "ghcr_pulls": 16221,
+    "ghcr_day": 49,
+    "ghcr_week": 578,
     "ghcr_week_start": "2026-12-26",
     "ghcr_week_end": "2027-01-01"
   }
